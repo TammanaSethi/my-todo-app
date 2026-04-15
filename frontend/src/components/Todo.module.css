@@ -1,0 +1,56 @@
+/* Container */
+.container {
+  text-align: center;
+  margin-top: 50px;
+  font-family: Arial;
+}
+
+/* Input section */
+.inputContainer {
+  margin-bottom: 20px;
+}
+
+.input {
+  padding: 10px;
+  width: 200px;
+  margin-right: 5px;
+}
+
+/* Buttons */
+.addBtn {
+  padding: 15px;
+  /* height:35px; */
+  cursor: pointer;
+  color:white;
+  background-color: blue;
+  border:none;
+  border-radius:15px;
+}
+
+.deleteBtn {
+  background: red;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+/* List */
+.list {
+  list-style: none;
+  padding: 0;
+}
+
+.listItem {
+  margin: 10px auto;
+  padding: 10px;
+  width: 300px;
+  border: 1px solid #ccc;
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.completed {
+  text-decoration: line-through;
+}
